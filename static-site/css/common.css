@@ -1,0 +1,118 @@
+/* ---- Wax Seal (signature motif) ---- */
+.wax-seal {
+  display: block;
+}
+
+/* ---- Section heading ---- */
+.section-heading {
+  text-align: center;
+  margin-bottom: 3.5rem;
+  opacity: 0;
+  transform: translateY(24px);
+}
+.section-heading__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 2.5rem;
+  color: var(--color-aubergine);
+}
+.section-heading__title.is-light { color: var(--color-ivory); }
+@media (min-width: 640px) { .section-heading__title { font-size: 3rem; } }
+@media (min-width: 768px) { .section-heading__title { font-size: 3.75rem; } }
+
+.section-heading__rule {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.section-heading__rule span:first-child,
+.section-heading__rule span:last-child {
+  height: 1px;
+  width: 2.5rem;
+  background: var(--color-rose-gold);
+}
+.section-heading__rule.is-light span:first-child,
+.section-heading__rule.is-light span:last-child {
+  background: var(--color-warm-gold-light);
+}
+.section-heading__dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-warm-gold);
+}
+.section-heading__subtitle {
+  font-family: var(--font-body);
+  margin-top: 1rem;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  color: rgba(61, 38, 69, 0.7);
+}
+.section-heading__subtitle.is-light { color: var(--color-lavender); }
+@media (min-width: 640px) { .section-heading__subtitle { font-size: 1.125rem; } }
+
+/* ---- Floating particles field ---- */
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.particles__item {
+  position: absolute;
+  user-select: none;
+}
+.particles__item--star { color: var(--color-warm-gold-light); }
+.particles__item--heart { color: var(--color-rose-gold-light); }
+.particles__item--petal { color: var(--color-blush); }
+.particles__item--sparkle { color: var(--color-lavender); }
+
+/* ---- Scroll progress bar ---- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  transform-origin: left;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #c98b96, #d4af6a, #d9ccf0);
+  z-index: 70;
+}
+
+/* ---- Cursor trail ---- */
+.cursor-trail {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+}
+.cursor-trail__heart {
+  position: absolute;
+  color: var(--color-rose-gold);
+  font-size: 14px;
+  animation: cursorFade 0.9s ease-out forwards;
+}
+
+/* ---- Theme toggle ---- */
+.theme-toggle {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 65;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(61, 38, 69, 0.15);
+  color: var(--color-rose-gold);
+  font-size: 1.15rem;
+  transition: transform 0.15s ease;
+}
+.theme-toggle:hover { transform: scale(1.08); }
+.theme-toggle:active { transform: scale(0.92); }
+html.dark .theme-toggle { color: var(--color-warm-gold-light); }

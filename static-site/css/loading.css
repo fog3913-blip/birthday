@@ -1,0 +1,79 @@
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(to bottom right, var(--color-plum-deep), var(--color-plum), var(--color-aubergine));
+}
+
+.loading-screen__stars {
+  position: absolute;
+  inset: 0;
+}
+.loading-screen__star {
+  position: absolute;
+  border-radius: 999px;
+  background: var(--color-warm-gold-light);
+}
+
+.loading-screen__phase {
+  position: relative;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.loading-screen__line1 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--color-lavender);
+  letter-spacing: 0.02em;
+}
+@media (min-width: 640px) { .loading-screen__line1 { font-size: 1.875rem; } }
+@media (min-width: 768px) { .loading-screen__line1 { font-size: 2.25rem; } }
+
+.loading-screen__subtext {
+  font-family: var(--font-script);
+  color: var(--color-warm-gold-light);
+  font-size: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.loading-screen__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 3rem;
+}
+@media (min-width: 640px) { .loading-screen__title { font-size: 3.75rem; } }
+@media (min-width: 768px) { .loading-screen__title { font-size: 4.5rem; } }
+
+.loading-screen__heart { font-size: 1.875rem; }
+
+.loading-screen__progress-wrap {
+  width: 14rem;
+}
+@media (min-width: 640px) { .loading-screen__progress-wrap { width: 18rem; } }
+
+.loading-screen__progress-track {
+  height: 2px;
+  background: rgba(217, 204, 240, 0.2);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.loading-screen__progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--color-rose-gold), var(--color-warm-gold), var(--color-lavender));
+}
+.loading-screen__progress-label {
+  text-align: center;
+  color: rgba(217, 204, 240, 0.7);
+  font-size: 0.75rem;
+  margin-top: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}

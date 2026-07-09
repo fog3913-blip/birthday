@@ -1,0 +1,104 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom right, var(--color-blush-light), var(--color-blush), var(--color-lavender));
+}
+
+.hero__orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(64px);
+}
+.hero__orb--one {
+  top: -8rem;
+  left: -6rem;
+  width: 24rem;
+  height: 24rem;
+  background: rgba(227, 182, 189, 0.5);
+}
+.hero__orb--two {
+  bottom: -8rem;
+  right: -6rem;
+  width: 28rem;
+  height: 28rem;
+  background: rgba(169, 143, 210, 0.3);
+}
+
+.hero__balloons {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hero__balloon {
+  position: absolute;
+  bottom: 0;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  padding: 0 1.5rem;
+  max-width: 48rem;
+}
+
+.hero__name {
+  font-family: var(--font-script);
+  font-size: 1.875rem;
+  color: var(--color-rose-gold);
+  margin: 0 0 0.5rem;
+  opacity: 0;
+}
+@media (min-width: 640px) { .hero__name { font-size: 2.25rem; } }
+
+.hero__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 3.75rem;
+  line-height: 1.1;
+  margin: 0;
+  opacity: 0;
+}
+@media (min-width: 640px) { .hero__title { font-size: 4.5rem; } }
+@media (min-width: 768px) { .hero__title { font-size: 6rem; } }
+
+.hero__subtitle {
+  font-family: var(--font-body);
+  color: rgba(61, 38, 69, 0.8);
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  line-height: 1.7;
+  opacity: 0;
+}
+@media (min-width: 640px) { .hero__subtitle { font-size: 1.125rem; } }
+
+.hero__cta {
+  margin-top: 2.5rem;
+  padding: 1rem 2.25rem;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+  color: var(--color-ivory);
+  background: linear-gradient(90deg, var(--color-rose-gold), var(--color-warm-gold));
+  box-shadow: 0 10px 24px rgba(201, 139, 150, 0.3);
+  opacity: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hero__cta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(201, 139, 150, 0.45);
+}
+.hero__cta:active { transform: scale(0.97); }
+
+.hero__scroll-cue {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(61, 38, 69, 0.5);
+}

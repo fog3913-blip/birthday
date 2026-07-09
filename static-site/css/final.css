@@ -1,0 +1,61 @@
+.final-section {
+  position: relative;
+  min-height: 100vh;
+  padding: 7rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(to bottom, var(--color-aubergine), var(--color-plum), var(--color-plum-deep));
+}
+
+.final-fireworks,
+.final-lanterns {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.firework {
+  position: absolute;
+}
+.firework span {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+}
+
+.lantern {
+  position: absolute;
+  opacity: 0;
+}
+
+.final-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 42rem;
+  padding: 0 1rem;
+}
+
+.final-line1 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--color-lavender);
+  line-height: 1.6;
+  opacity: 0;
+}
+@media (min-width: 640px) { .final-line1 { font-size: 1.875rem; } }
+@media (min-width: 768px) { .final-line1 { font-size: 2.25rem; } }
+
+.final-line2 {
+  font-family: var(--font-script);
+  font-size: 3.75rem;
+  margin-top: 2.5rem;
+  opacity: 0;
+}
+@media (min-width: 640px) { .final-line2 { font-size: 4.5rem; } }
+@media (min-width: 768px) { .final-line2 { font-size: 6rem; } }

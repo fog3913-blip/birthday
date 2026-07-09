@@ -1,0 +1,20 @@
+:root {
+  /* ---- Palette ---- */
+  --color-blush: #f7d9e3;
+  --color-blush-light: #fdf0f4;
+  --color-lavender: #d9ccf0;
+  --color-lavender-deep: #a98fd2;
+  --color-rose-gold: #c98b96;
+  --color-rose-gold-light: #e3b6bd;
+  --color-warm-gold: #d4af6a;
+  --color-warm-gold-light: #ecd4a3;
+  --color-ivory: #fff8f3;
+  --color-plum: #2b1b3d;
+  --color-plum-deep: #1a1025;
+  --color-aubergine: #3d2645;
+
+  /* ---- Typography ---- */
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Jost', sans-serif;
+  --font-script: 'Parisienne', cursive;
+}
